@@ -1,0 +1,1 @@
+This page is to walk through how the game flows with game screens
