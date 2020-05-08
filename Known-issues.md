@@ -1,2 +1,3 @@
 ## DiceRollerInJava.java 
-- crash after selecting new colour
+- (FIXED) crash after selecting new colour
+- Colour doesn't get applied after selecting colour.
